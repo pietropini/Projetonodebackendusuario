@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>cadastro de usuáros</h1>
+<form id="form-usuario">
+    <input type="hidden" id="usuario-id">
+    <input type="text" id="nome" placeholder="DIgite o nome aqui" required>
+    <input type="email" id="email" placeholder="digite seu E-mail aqui" required>
+    <button type="submit" id="btn-salvar">Salvar</button>
+    <button type="button" id="btn-cancelar" style="display: none;">Cancelar</button> 
+</form>
+<h2>lista de registros</h2>
+<table>
+    <thead>
+        <tr>
+            <th>nome</th>
+            <th>E-mail</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody id="corpo-tabela"></tbody>
+</table>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
